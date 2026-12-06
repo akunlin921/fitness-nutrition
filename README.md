@@ -1,8 +1,20 @@
-# 🏋️ fitness-nutrition
+﻿# 🏋️ fitness-nutrition
 
 > 力量训练者的营养执行手册 —— 一个可以直接装进 AI Agent 的营养决策 skill。
 
-**语言**：中文 ｜ **章节**：8 ｜ **文件**：12 ｜ **格式**：`SKILL.md` + 分章 Markdown
+**8 章 · 12 文件 · 中文** ｜ 不问原理，直接给克数
+
+## ⚡ 30 秒上手
+
+```bash
+git clone https://github.com/akunlin921/fitness-nutrition.git ~/.agents/skills/fitness-nutrition
+```
+
+用的是 Claude Code？把路径换成 `~/.claude/skills/fitness-nutrition` 即可。装完直接问：
+
+> 我 75kg，体脂 18%，12 周想减到 12%，一天该吃多少蛋白？
+
+不装也能看——从 [`SKILL.md`](SKILL.md) 读起，那是全部核心框架。
 
 ---
 
@@ -34,14 +46,14 @@
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone https://github.com/YOUR_NAME/fitness-nutrition.git ~/.agents/skills/fitness-nutrition
+git clone https://github.com/akunlin921/fitness-nutrition.git ~/.agents/skills/fitness-nutrition
 ```
 
 ### Claude Code
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/YOUR_NAME/fitness-nutrition.git ~/.claude/skills/fitness-nutrition
+git clone https://github.com/akunlin921/fitness-nutrition.git ~/.claude/skills/fitness-nutrition
 ```
 
 ### 手动
