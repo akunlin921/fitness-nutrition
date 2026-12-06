@@ -1,0 +1,22 @@
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# 本机私人内容（原书文本、个人数据）不入库
+原文/
+*.pdf
+*.epub
+*.mobi
+
+# 临时文件
+*.log
+*.tmp
+~$*
+
+# 依赖（本项目不需要，防御性忽略）
+node_modules/
+__pycache__/
